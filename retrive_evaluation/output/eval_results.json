@@ -1,0 +1,7 @@
+{
+  "num_questions": 180,
+  "top_k": 5,
+  "hit_rate": 0.7278,
+  "mrr": 0.6944,
+  "rbac_leaks": 0
+}

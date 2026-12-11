@@ -1,0 +1,17 @@
+# Phase 1: OCR & Preprocessing
+pdf2image
+pytesseract
+pillow
+
+# Phase 3-5: Embeddings & Pinecone Vector Store
+sentence-transformers
+pinecone
+python-dotenv
+
+# Phase 6: LLM Security & Guardrails
+guardrails-ai
+
+# Notebooks & Execution
+jupyter
+ipykernel
+nbconvert
